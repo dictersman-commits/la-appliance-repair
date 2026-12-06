@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nosotros · Baha Appliance Repair | Los Ángeles</title>
+  <meta name="description" content="Baha Appliance Repair  &mdash;  empresa de reparación de electrodomésticos con licencia y seguro en Los Ángeles. Registro CA BHGS #A51688. Dueño: Bakyt Aliev.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../service-styles.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    .about-hero { background: var(--ink); padding: 96px 80px; display: flex; flex-direction: column; gap: 20px; }
+    .about-hero-eyebrow { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    .about-hero h1 { font-family: var(--font-head); font-size: 56px; font-weight: 800; color: #fff; line-height: 1.0; letter-spacing: -1.6px; max-width: 800px; }
+    .about-hero p { color: var(--on-dark-muted); font-size: 19px; line-height: 1.6; max-width: 640px; }
+    .about-body { padding: 96px 80px; display: flex; gap: 80px; align-items: flex-start; }
+    .about-left { flex: 1; display: flex; flex-direction: column; gap: 48px; }
+    .about-right { width: 480px; flex-shrink: 0; display: flex; flex-direction: column; gap: 24px; }
+    .about-section { display: flex; flex-direction: column; gap: 16px; }
+    .about-section-title { font-family: var(--font-head); font-size: 32px; font-weight: 800; color: var(--text); letter-spacing: -0.8px; }
+    .about-section p { color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .stat-box { background: var(--cream); padding: 28px 24px; display: flex; flex-direction: column; gap: 6px; }
+    .stat-value { font-family: var(--font-head); font-size: 36px; font-weight: 800; color: var(--text); letter-spacing: -1px; line-height: 1; }
+    .stat-label { color: var(--muted); font-size: 14px; }
+    .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .value-card { background: var(--cream); padding: 28px 24px; display: flex; flex-direction: column; gap: 10px; }
+    .value-icon { width: 44px; height: 44px; background: #FFE9DE; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+    .value-icon i { color: var(--accent); }
+    .value-title { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--text); }
+    .value-desc { color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .license-card { background: #fff; border-radius: 20px; border: 1px solid var(--line); overflow: hidden; box-shadow: 0 8px 32px rgba(14,27,44,0.08); }
+    .license-header { background: var(--ink); padding: 20px 24px; display: flex; gap: 12px; align-items: center; }
+    .license-header i { color: var(--accent); }
+    .license-header-text { display: flex; flex-direction: column; gap: 2px; }
+    .license-header-title { color: #fff; font-size: 15px; font-weight: 700; }
+    .license-header-sub { color: var(--on-dark-muted); font-size: 12px; }
+    .license-img-wrap { position: relative; }
+    .license-img { width: 100%; display: block; }
+    .license-img-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 16px 20px; background: linear-gradient(transparent, rgba(14,27,44,0.85)); display: flex; gap: 8px; align-items: center; }
+    .license-img-overlay i { color: #3DDC84; flex-shrink: 0; }
+    .license-img-overlay span { color: #fff; font-size: 13px; font-weight: 600; }
+    .license-details { padding: 20px 24px; display: flex; flex-direction: column; gap: 10px; }
+    .license-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .license-row:last-child { border-bottom: none; }
+    .license-key { color: var(--muted); font-size: 13px; }
+    .license-val { color: var(--text); font-size: 13px; font-weight: 600; }
+    .license-val.valid { color: #1FA45B; }
+    .info-box { background: var(--sand); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+    .info-box-title { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+    .info-item { display: flex; gap: 10px; align-items: flex-start; }
+    .info-item i { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+    .info-item span { color: var(--text); font-size: 15px; line-height: 1.4; }
+    @media (max-width: 1024px) { .about-body { flex-direction: column; } .about-right { width: 100%; } }
+    @media (max-width: 768px) { .about-hero { padding: 56px 20px; } .about-hero h1 { font-size: 32px; } .about-body { padding: 56px 20px; gap: 40px; } .stats-row { grid-template-columns: 1fr; } .values-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="utility-bar"><div class="utility-left"><div class="utility-item"><i data-lucide="clock-3" width="14" height="14"></i><span>Abierto 24/7 · Siempre disponible</span></div><div class="utility-item"><i data-lucide="map-pin" width="14" height="14"></i><span>Servimos todo el Condado de Los Ángeles</span></div><div class="utility-item"><i data-lucide="languages" width="14" height="14"></i><span>Se habla español</span></div></div><div class="utility-right"><i data-lucide="badge-check" width="14" height="14"></i><span>Registro CA BHGS #A51688 · Asegurados</span></div></div>
+
+<nav class="nav"><a href="index.html" class="logo"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><div class="logo-wordmark"><span class="logo-brand">bahaappliancerepair</span><span class="logo-tag">repair · los angeles</span></div></a><ul class="nav-links"><li><a href="index.html#services">Servicios</a></li><li><a href="index.html#brands">Marcas</a></li><li><a href="index.html#areas">Áreas</a></li><li><a href="index.html#booking">Precios</a></li><li><a href="index.html#reviews">Reseñas</a></li><li><a href="about.html" class="active">Nosotros</a></li></ul><div class="nav-actions"><div class="nav-phone"><i data-lucide="phone" width="18" height="18"></i><div class="nav-phone-text"><span class="nav-phone-caption">Llame o escriba 24/7</span><a href="tel:13236036399" class="nav-phone-number">(323) 603-6399</a></div></div><div class="lang-switcher"><a href="../about.html" class="lang-btn">EN</a><a href="#" class="lang-btn lang-active">ES</a></div><a href="#booking" class="btn-book">Reservar Servicio <i data-lucide="arrow-right" width="16" height="16"></i></a></div><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></nav>
+
+<div class="mobile-menu" id="mobile-menu"><div class="mobile-menu-header"><a href="index.html" class="logo" onclick="closeMobileMenu()"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><div class="logo-wordmark"><span class="logo-brand">bahaappliancerepair</span><span class="logo-tag">repair · los angeles</span></div></a><button class="mobile-menu-close" id="mobile-menu-close"><i data-lucide="x" width="28" height="28"></i></button></div><ul class="mobile-nav-links"><li><a href="index.html#services" onclick="closeMobileMenu()">Servicios</a></li><li><a href="index.html#areas" onclick="closeMobileMenu()">Áreas</a></li><li><a href="index.html#reviews" onclick="closeMobileMenu()">Reseñas</a></li><li><a href="#booking" onclick="closeMobileMenu()">Reservar</a></li></ul><div class="mobile-menu-cta"><a href="#booking" class="btn-primary-full" onclick="closeMobileMenu()"><i data-lucide="calendar-check" width="20" height="20"></i> Reservar Servicio Hoy</a><a href="tel:13236036399" class="btn-outline-full"><i data-lucide="phone" width="20" height="20"></i> (323) 603-6399</a></div></div>
+
+<div class="about-hero">
+  <span class="about-hero-eyebrow">SOBRE NOSOTROS</span>
+  <h1>El servicio de reparación de confianza de Los Ángeles  &mdash;  con licencia, local y aquí desde el primer día.</h1>
+  <p>Baha Appliance Repair es una empresa de servicios registrada en el estado que opera en todo el Condado de Los Ángeles. No somos una franquicia  &mdash;  solo un equipo local que se enorgullece de llegar a tiempo, cobrar de manera justa y reparar correctamente desde el primer intento.</p>
+</div>
+
+<div class="about-body">
+  <div class="about-left">
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <span class="stat-value">14K+</span>
+        <span class="stat-label">Reparaciones completadas</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-value">4.9★</span>
+        <span class="stat-label">Calificación promedio</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-value">90 días</span>
+        <span class="stat-label">Garantía de piezas y mano de obra</span>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2 class="about-section-title">Quiénes somos</h2>
+      <p>Baha Appliance Repair fue fundada por <strong>Bakyt Aliev</strong> con un objetivo: dar a los propietarios de viviendas de Los Ángeles un servicio de reparación en el que realmente puedan confiar. Sin precios engañosos, sin ventanas de tiempo vagas, sin técnicos subcontratados.</p>
+      <p>Cada técnico en nuestro equipo está capacitado por los fabricantes, con verificación de antecedentes, y llega en uniforme con cubre zapatos. Llevamos más de 1,200 piezas comunes en cada camión para que la mayor&#237;a de trabajos se completen en la primera visita.</p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon"><i data-lucide="shield-check" width="22" height="22"></i></div>
+        <span class="value-title">Licenciado y Asegurado</span>
+        <span class="value-desc">Registro CA BHGS #A51688. Plenamente asegurados para su tranquilidad.</span>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i data-lucide="tag" width="22" height="22"></i></div>
+        <span class="value-title">Precios Transparentes</span>
+        <span class="value-desc">Usted aprueba el presupuesto antes de que comience el trabajo. Sin sorpresas.</span>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i data-lucide="clock" width="22" height="22"></i></div>
+        <span class="value-title">Servicio el Mismo Día</span>
+        <span class="value-desc">Reserve antes de las 2 PM y reciba servicio hoy. Sin cargos adicionales por noches o fines de semana.</span>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i data-lucide="wrench" width="22" height="22"></i></div>
+        <span class="value-title">Reparación en la Primera Visita</span>
+        <span class="value-desc">Más de 1,200 piezas en cada camión. la mayor&#237;a de reparaciones completadas en la primera visita.</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="about-right">
+
+    <div class="license-card">
+      <div class="license-header">
+        <i data-lucide="badge-check" width="22" height="22"></i>
+        <div class="license-header-text">
+          <span class="license-header-title">Licencia Estatal de Contratista</span>
+          <span class="license-header-sub">Estado de California · BHGS</span>
+        </div>
+      </div>
+      <div class="license-img-wrap">
+        <img src="../images/license.jpg" alt="Licencia CA BHGS" class="license-img" onerror="this.parentElement.style.display='none'">
+        <div class="license-img-overlay">
+          <i data-lucide="check-circle" width="18" height="18"></i>
+          <span>Licencia verificada y vigente</span>
+        </div>
+      </div>
+      <div class="license-details">
+        <div class="license-row">
+          <span class="license-key">Empresa</span>
+          <span class="license-val">BAHA APPLIANCE</span>
+        </div>
+        <div class="license-row">
+          <span class="license-key">Dueño / Presidente</span>
+          <span class="license-val">Bakyt Aliev</span>
+        </div>
+        <div class="license-row">
+          <span class="license-key">No. de Registro</span>
+          <span class="license-val">A51688</span>
+        </div>
+        <div class="license-row">
+          <span class="license-key">Emitido</span>
+          <span class="license-val">16 de octubre de 2026</span>
+        </div>
+        <div class="license-row">
+          <span class="license-key">Válido Hasta</span>
+          <span class="license-val valid">31 de octubre de 2027 ✓</span>
+        </div>
+        <div class="license-row">
+          <span class="license-key">Estado</span>
+          <span class="license-val">California</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <span class="info-box-title">Contacto y Ubicación</span>
+      <div class="info-item">
+        <i data-lucide="map-pin" width="18" height="18"></i>
+        <span>415 S Oxford Ave, Los Angeles CA 90020</span>
+      </div>
+      <div class="info-item">
+        <i data-lucide="phone" width="18" height="18"></i>
+        <span><a href="tel:13236036399" style="color:inherit;text-decoration:none;">(323) 603-6399</a></span>
+      </div>
+      <div class="info-item">
+        <i data-lucide="mail" width="18" height="18"></i>
+        <span><a href="mailto:help@bahaappliancerepair.com" style="color:inherit;text-decoration:none;">help@bahaappliancerepair.com</a></span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<section class="booking" id="booking"><div class="booking-panel"><div class="booking-copy"><h2 class="booking-title">¿Electrodoméstico con problemas?</h2><p class="booking-body">Disponible 24/7 en todo el Condado de LA. Sin cargos adicionales por noches, fines de semana o festivos.</p><div class="guarantees"><div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>Diagnóstico $79, incluido con reparación</span></div><div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>90 días de garantía en piezas y mano de obra</span></div><div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>Sin cargos por horas extra  &mdash;  7 días a la semana</span></div></div></div><div class="booking-form"><h3 class="form-title">Programe su reparación</h3><div class="form-field"><label class="form-label">Electrodoméstico</label><div class="form-input"><i data-lucide="wrench" width="18" height="18"></i><select><option>Seleccione un electrodoméstico</option><option>Refrigerador</option><option>Lavadora</option><option>Secadora</option><option>Lavavajillas</option><option>Horno / Estufa</option><option>Cocina</option><option>Microondas</option><option>Enfriador de Vino</option></select><i data-lucide="chevron-down" width="18" height="18"></i></div></div><div class="form-field"><label class="form-label">Teléfono</label><div class="form-input"><i data-lucide="phone" width="18" height="18"></i><input type="tel" placeholder="ej. (310) 555-0199"></div></div><button class="btn-submit" onclick="handleSubmit(event)">Ver ventanas de llegada de hoy <i data-lucide="arrow-right" width="18" height="18"></i></button><p class="form-fine-print">Al enviar, acepta recibir mensajes de texto. Pueden aplicar tarifas. Responda STOP para cancelar.</p></div></div></section>
+
+<footer class="footer"><div class="footer-top"><div class="footer-brand-col"><div class="footer-logo"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><span class="footer-brand">bahaappliancerepair</span></div><p class="footer-about">Empresa familiar en LA. Registro CA BHGS #A51688.</p><div class="footer-contact"><a href="tel:13236036399" class="footer-contact-item"><i data-lucide="phone" width="16" height="16"></i>(323) 603-6399</a><a href="mailto:help@bahaappliancerepair.com" class="footer-contact-item"><i data-lucide="mail" width="16" height="16"></i>help@bahaappliancerepair.com</a></div></div><div class="footer-col"><span class="footer-col-heading">SERVICIOS</span><a href="refrigerators.html">Reparación de Refrigeradores</a><a href="washers.html">Reparación de Lavadoras</a><a href="dryers.html">Reparación de Secadoras</a><a href="dishwashers.html">Reparación de Lavavajillas</a><a href="ovens-ranges.html">Reparación de Hornos y Estufas</a><a href="cooktops.html">Reparación de Cocinas</a><a href="microwaves.html">Reparación de Microondas</a><a href="wine-coolers.html">Reparación de Enfriadores</a></div><div class="footer-col"><span class="footer-col-heading">ÁREAS</span><a href="index.html#areas">Westside</a><a href="index.html#areas">Valle de San Fernando</a><a href="index.html#areas">Centro y East Side</a><a href="index.html#areas">South Bay</a><a href="index.html#areas">Long Beach</a></div><div class="footer-col" style="max-width:200px"><span class="footer-col-heading">HORARIO</span><div class="footer-hours-row"><span class="footer-hours-day">Lun  &ndash;  Dom</span><span class="footer-hours-time">24/7</span></div></div></div><div class="footer-bottom"><span class="footer-copyright">© 2026 Baha Appliance Repair. Todos los derechos reservados.</span><div class="footer-legal"><a href="#">Política de Privacidad</a><a href="#">Términos de Servicio</a></div></div></footer>
+
+<script>lucide.createIcons();const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu'),mobileMenuClose=document.getElementById('mobile-menu-close');hamburger.addEventListener('click',()=>{mobileMenu.classList.add('open');document.body.style.overflow='hidden';lucide.createIcons();});mobileMenuClose.addEventListener('click',closeMobileMenu);function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow='';}async function handleSubmit(e){e.preventDefault();const btn=e.currentTarget;const form=btn.closest('.booking-form');const sel=form.querySelector('select');const appliance=sel?sel.value:'';const phone=form.querySelector('input[type="tel"]').value.trim();if(!phone){alert('Por favor ingrese su número de teléfono.');return;}const token='9169609632:AAH_Rpe9zzPdvUUtk4yrJoLP6lybMa-qUdI';const ids=['723612241','6243887734'];const time=new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles',dateStyle:'medium',timeStyle:'short'});const text='🔧 Nueva Solicitud\n\n📱 Electrodoméstico: '+(appliance||'No especificado')+'\n📞 Teléfono: '+phone+'\n🌐 Página: Sobre Nosotros (ES)\n⏰ Hora: '+time+' (LA)';btn.disabled=true;btn.style.opacity='0.7';try{await Promise.all(ids.map(function(id){return fetch('https://api.telegram.org/bot'+token+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:id,text:text})});}));form.innerHTML='<div style="text-align:center;padding:48px 24px"><div style="font-size:52px;margin-bottom:16px">✅</div><h3 style="font-family:sans-serif;font-size:22px;color:#0E1B2C;margin-bottom:8px">¡Solicitud recibida!</h3><p style="color:#5B6675;font-size:15px">Le enviaremos las ventanas de llegada en 2 minutos.</p><a href="tel:13236036399" style="display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:#FF5A1F;color:#fff;border-radius:8px;padding:12px 22px;font-weight:600;text-decoration:none;font-size:15px">Llamar (323) 603-6399</a></div>';}catch(err){btn.disabled=false;btn.style.opacity='1';alert('Algo salió mal. Llámenos al (323) 603-6399.);}}</script>
+</body></html>

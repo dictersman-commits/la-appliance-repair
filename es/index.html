@@ -1,0 +1,594 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reparación de Electrodomésticos en Los Ángeles · Mismo Día | Baha Appliance Repair</title>
+  <meta name="description" content="Reparación de refrigeradores, lavadoras, secadoras, hornos y lavavajillas en Los Ángeles. Servicio el mismo día, precios transparentes, garantía de 90 días. Llame (323) 603-6399.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Archivo:wght@600;700;800&family=Playfair+Display:wght@700;800&family=Oswald:wght@600&family=Lora:wght@600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0E1B2C; --ink-2: #16283F; --cream: #FAF6EF; --sand: #F1E9DC;
+      --accent: #FF5A1F; --accent-dark: #E04812; --text: #0E1B2C; --muted: #5B6675;
+      --line: #E2D9CB; --on-dark: #FFFFFF; --on-dark-muted: #A9B4C2;
+      --font-head: 'Bricolage Grotesque', sans-serif; --font-body: 'Inter', sans-serif;
+    }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: var(--font-body); background: var(--cream); color: var(--text); line-height: 1.5; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    .lang-switcher { display: flex; border: 1.5px solid var(--line); border-radius: 6px; overflow: hidden; flex-shrink: 0; }
+    .lang-btn { padding: 6px 11px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.5px; transition: all 0.2s; text-decoration: none; }
+    .lang-btn:hover { background: var(--sand); color: var(--text); }
+    .lang-btn.lang-active { background: var(--ink); color: #fff; pointer-events: none; }
+
+    .utility-bar { background: var(--ink); padding: 10px 80px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .utility-left { display: flex; gap: 28px; align-items: center; }
+    .utility-item { display: flex; gap: 8px; align-items: center; color: var(--on-dark-muted); font-size: 13px; }
+    .utility-item i { color: var(--accent); flex-shrink: 0; }
+    .utility-right { display: flex; gap: 8px; align-items: center; color: var(--on-dark-muted); font-size: 13px; }
+    .utility-right i { color: var(--accent); flex-shrink: 0; }
+
+    .nav { background: var(--cream); border-bottom: 1px solid var(--line); padding: 22px 80px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    .logo { display: flex; gap: 10px; align-items: center; text-decoration: none; }
+    .logo-mark { width: 40px; height: 40px; background: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .logo-mark i { color: #fff; }
+    .logo-wordmark { display: flex; flex-direction: column; }
+    .logo-brand { font-family: var(--font-head); font-size: 21px; font-weight: 800; letter-spacing: -0.4px; color: var(--text); line-height: 1.1; }
+    .logo-tag { font-size: 10px; font-weight: 600; letter-spacing: 1.6px; color: var(--muted); }
+    .nav-links { display: flex; gap: 36px; align-items: center; list-style: none; }
+    .nav-links a { font-size: 15px; font-weight: 500; color: var(--text); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-actions { display: flex; gap: 16px; align-items: center; }
+    .nav-phone { display: flex; gap: 10px; align-items: center; }
+    .nav-phone i { color: var(--accent); }
+    .nav-phone-text { display: flex; flex-direction: column; }
+    .nav-phone-caption { font-size: 11px; color: var(--muted); }
+    .nav-phone-number { font-size: 16px; font-weight: 700; color: var(--text); }
+    .btn-book { display: flex; gap: 8px; align-items: center; background: var(--accent); color: #fff; border-radius: 8px; padding: 14px 22px; font-size: 15px; font-weight: 600; transition: background 0.2s; border: none; cursor: pointer; }
+    .btn-book:hover { background: var(--accent-dark); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+    .mobile-menu { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--cream); z-index: 200; padding: 24px; flex-direction: column; overflow-y: auto; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+    .mobile-menu-close { background: none; border: none; cursor: pointer; padding: 8px; color: var(--text); }
+    .mobile-nav-links { display: flex; flex-direction: column; list-style: none; border-top: 1px solid var(--line); }
+    .mobile-nav-links li { border-bottom: 1px solid var(--line); }
+    .mobile-nav-links a { display: block; padding: 18px 0; font-size: 18px; font-weight: 500; color: var(--text); }
+    .mobile-menu-cta { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; }
+    .btn-primary-full { display: flex; justify-content: center; align-items: center; gap: 8px; background: var(--accent); color: #fff; border-radius: 10px; padding: 18px; font-size: 17px; font-weight: 700; border: none; cursor: pointer; }
+    .btn-outline-full { display: flex; justify-content: center; align-items: center; gap: 8px; background: transparent; color: var(--text); border-radius: 10px; padding: 17px; font-size: 17px; font-weight: 700; border: 2px solid var(--line); }
+    .mobile-lang { display: flex; gap: 8px; justify-content: center; padding: 16px 0; }
+
+    /* HERO */
+    .hero { position: relative; height: 780px; background: var(--ink); overflow: hidden; display: flex; align-items: center; padding: 0 80px; }
+    .hero-bg { position: absolute; right: 0; top: 0; width: 65%; height: 100%; object-fit: cover; }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, #0E1B2C 0%, #0E1B2C 36%, rgba(14,27,44,0.7) 50%, transparent 70%); }
+    .hero-content { position: relative; z-index: 2; max-width: 640px; display: flex; flex-direction: column; gap: 28px; }
+    .availability-pill { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border-radius: 100px; padding: 8px 14px; width: fit-content; }
+    .live-dot { width: 8px; height: 8px; background: #3DDC84; border-radius: 50%; flex-shrink: 0; }
+    .availability-pill span { color: #fff; font-size: 13px; font-weight: 600; }
+    .hero-headline { font-family: var(--font-head); font-size: 80px; font-weight: 800; color: #fff; line-height: 1; letter-spacing: -2.4px; }
+    .hero-subhead { color: #D5DCE5; font-size: 19px; max-width: 540px; line-height: 1.5; }
+    .hero-ctas { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .btn-hero-primary { display: flex; gap: 10px; align-items: center; background: var(--accent); color: #fff; border-radius: 10px; padding: 18px 28px; font-size: 17px; font-weight: 700; box-shadow: 0 10px 24px rgba(255,90,31,0.25); border: none; cursor: pointer; transition: background 0.2s; }
+    .btn-hero-primary:hover { background: var(--accent-dark); }
+    .btn-hero-call { display: flex; gap: 10px; align-items: center; background: rgba(255,255,255,0.08); color: #fff; border-radius: 10px; padding: 17px 26px; font-size: 17px; font-weight: 700; border: 1.5px solid #fff; cursor: pointer; }
+    .hero-fee-note { color: var(--on-dark-muted); font-size: 14px; }
+    .hero-trust { display: flex; gap: 36px; border-top: 1px solid rgba(255,255,255,0.18); padding-top: 24px; flex-wrap: wrap; }
+    .hero-stat { display: flex; flex-direction: column; gap: 4px; }
+    .hero-stat-value { display: flex; gap: 6px; align-items: center; color: #fff; font-family: var(--font-head); font-size: 28px; font-weight: 800; letter-spacing: -0.6px; line-height: 1; }
+    .hero-stat-value i { color: var(--accent); }
+    .hero-stat-label { color: var(--on-dark-muted); font-size: 13px; }
+
+    /* BRANDS */
+    .brands-strip { background: var(--sand); padding: 28px 80px; display: flex; gap: 48px; align-items: center; }
+    .brands-caption { color: var(--muted); font-size: 13px; font-weight: 600; line-height: 1.4; white-space: nowrap; flex-shrink: 0; }
+    .brand-wordmarks { display: flex; justify-content: space-between; align-items: center; flex: 1; gap: 24px; flex-wrap: wrap; }
+    .brand-wordmarks span { color: #6B7380; font-size: 17px; white-space: nowrap; }
+
+    /* SERVICES */
+    .services { padding: 112px 80px; display: flex; flex-direction: column; gap: 56px; }
+    .section-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 64px; }
+    .section-heading-group { max-width: 640px; display: flex; flex-direction: column; gap: 16px; }
+    .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-dark); }
+    .section-title { font-family: var(--font-head); font-size: 52px; font-weight: 800; line-height: 1.05; letter-spacing: -1.6px; color: var(--text); }
+    .section-intro { color: var(--muted); font-size: 17px; line-height: 1.55; max-width: 420px; }
+    .service-grid { border-top: 1px solid var(--line); }
+    .service-row { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+    a.service-card { padding: 36px 32px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid var(--line); text-decoration: none; transition: background 0.2s; }
+    a.service-card:first-child { padding-left: 0; }
+    a.service-card:last-child { border-right: none; }
+    a.service-card:hover { background: #fff; }
+    a.service-card:hover .service-title { color: var(--accent); }
+    a.service-card:hover .service-btn { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .service-photo { width: 100%; height: 200px; object-fit: cover; border-radius: 12px; }
+    .service-title { font-family: var(--font-head); font-size: 23px; font-weight: 700; letter-spacing: -0.4px; color: var(--text); }
+    .service-desc { color: var(--muted); font-size: 15px; line-height: 1.5; flex: 1; }
+    .service-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 6px; }
+    .service-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 8px; border: 1.5px solid var(--line); background: transparent; color: var(--text); font-family: var(--font-body); font-size: 14px; font-weight: 600; transition: all 0.2s; cursor: pointer; width: fit-content; margin-top: 4px; }
+
+    /* HOW IT WORKS */
+    .how-it-works { background: var(--ink); padding: 112px 80px; display: flex; gap: 80px; align-items: center; }
+    .van-image-wrap { position: relative; flex-shrink: 0; width: 560px; }
+    .van-image { width: 100%; height: 600px; object-fit: cover; border-radius: 20px; }
+    .eta-tag { position: absolute; top: 24px; left: 24px; display: flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.94); border-radius: 100px; padding: 10px 16px; }
+    .eta-tag i { color: var(--accent-dark); }
+    .eta-tag span { color: var(--text); font-size: 13px; font-weight: 600; }
+    .steps-column { flex: 1; display: flex; flex-direction: column; gap: 40px; }
+    .steps-heading-group { display: flex; flex-direction: column; gap: 16px; }
+    .eyebrow-light { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    .section-title-light { font-family: var(--font-head); font-size: 48px; font-weight: 800; line-height: 1.06; letter-spacing: -1.4px; color: #fff; }
+    .steps { display: flex; flex-direction: column; }
+    .step { display: flex; gap: 28px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.12); }
+    .step:last-child { border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .step-number { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--accent); flex-shrink: 0; min-width: 28px; }
+    .step-text { display: flex; flex-direction: column; gap: 8px; }
+    .step-title { font-family: var(--font-head); font-size: 24px; font-weight: 700; letter-spacing: -0.3px; color: #fff; }
+    .step-desc { color: var(--on-dark-muted); font-size: 16px; line-height: 1.55; }
+    .btn-steps-cta { display: inline-flex; gap: 10px; align-items: center; background: var(--accent); color: #fff; border-radius: 10px; padding: 18px 28px; font-size: 17px; font-weight: 700; border: none; cursor: pointer; width: fit-content; }
+
+    /* SERVICE AREAS */
+    .service-areas { padding: 112px 80px; display: flex; gap: 72px; align-items: center; }
+    .area-copy { flex: 1; display: flex; flex-direction: column; gap: 28px; }
+    .area-heading-group { display: flex; flex-direction: column; gap: 16px; }
+    .area-title { font-family: var(--font-head); font-size: 48px; font-weight: 800; line-height: 1.06; letter-spacing: -1.4px; color: var(--text); }
+    .area-body { color: var(--muted); font-size: 17px; line-height: 1.55; }
+    .zip-checker { display: flex; gap: 8px; align-items: center; background: #fff; border-radius: 12px; border: 1px solid var(--line); padding: 8px; }
+    .zip-input-wrap { display: flex; gap: 10px; align-items: center; flex: 1; padding: 0 12px; }
+    .zip-input-wrap i { color: var(--muted); flex-shrink: 0; }
+    .zip-input { border: none; outline: none; font-family: var(--font-body); font-size: 16px; color: var(--text); background: transparent; width: 100%; }
+    .zip-input::placeholder { color: #8A93A0; }
+    .btn-zip-check { background: var(--ink); color: #fff; border-radius: 8px; padding: 14px 22px; font-size: 15px; font-weight: 600; border: none; cursor: pointer; white-space: nowrap; }
+    .neighborhoods { display: flex; flex-direction: column; gap: 10px; }
+    .neighborhood-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .neighborhood-tag { display: flex; gap: 6px; align-items: center; border-radius: 100px; border: 1px solid var(--line); padding: 8px 14px; }
+    .neighborhood-tag i { color: #1FA45B; flex-shrink: 0; }
+    .neighborhood-tag span { color: var(--text); font-size: 14px; font-weight: 500; }
+    .neighborhood-more { display: inline-flex; background: var(--ink); border-radius: 100px; padding: 8px 14px; color: #fff; font-size: 14px; font-weight: 600; }
+    .map-wrap { position: relative; flex-shrink: 0; width: 600px; }
+    .map-image { width: 100%; height: 640px; object-fit: cover; border-radius: 20px; }
+    .hub-card { position: absolute; bottom: 24px; left: 24px; right: 24px; background: #fff; border-radius: 14px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 12px 32px rgba(14,27,44,0.15); }
+    .hub-stat { display: flex; flex-direction: column; gap: 2px; }
+    .hub-value { font-family: var(--font-head); font-size: 24px; font-weight: 800; color: var(--text); line-height: 1; }
+    .hub-label { color: var(--muted); font-size: 13px; }
+
+    /* REVIEWS */
+    .reviews { background: var(--sand); padding: 112px 80px; display: flex; flex-direction: column; gap: 56px; }
+    .reviews-header { display: flex; justify-content: space-between; align-items: flex-end; }
+    .reviews-heading-group { max-width: 720px; display: flex; flex-direction: column; gap: 16px; }
+    .reviews-title { font-family: var(--font-head); font-size: 52px; font-weight: 800; line-height: 1.05; letter-spacing: -1.6px; color: var(--text); }
+    .scores { display: flex; gap: 12px; }
+    .score-card { background: #fff; border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px; }
+    .score-platform { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .score-row { display: flex; gap: 6px; align-items: center; }
+    .score-value { font-family: var(--font-head); font-size: 24px; font-weight: 800; color: var(--text); line-height: 1; }
+    .score-row i { color: #F5A524; }
+    .score-count { color: var(--muted); font-size: 12px; }
+    .review-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .review-card { border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 24px; justify-content: space-between; }
+    .review-card-dark { background: var(--ink); }
+    .review-card-light { background: #fff; }
+    .review-top { display: flex; flex-direction: column; gap: 20px; }
+    .review-stars { display: flex; gap: 3px; }
+    .review-stars i { color: #F5A524; }
+    .review-quote { font-size: 18px; line-height: 1.55; }
+    .review-quote-dark { color: #fff; }
+    .review-quote-light { color: var(--text); }
+    .review-author { display: flex; gap: 12px; align-items: center; padding-top: 20px; }
+    .review-author-dark { border-top: 1px solid rgba(255,255,255,0.12); }
+    .review-author-light { border-top: 1px solid var(--line); }
+    .avatar { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; flex-shrink: 0; }
+    .avatar-orange { background: var(--accent); color: #fff; }
+    .avatar-peach { background: #FFE6DA; color: var(--accent-dark); }
+    .author-info { display: flex; flex-direction: column; gap: 2px; }
+    .author-name-dark { color: #fff; font-size: 15px; font-weight: 700; }
+    .author-name-light { color: var(--text); font-size: 15px; font-weight: 700; }
+    .author-appliance-dark { color: var(--on-dark-muted); font-size: 13px; }
+    .author-appliance-light { color: var(--muted); font-size: 13px; }
+
+    /* BOOKING */
+    .booking { padding: 112px 80px; }
+    .booking-panel { background: linear-gradient(135deg, #FF6A2B 0%, #E0400C 100%); border-radius: 24px; padding: 64px; display: flex; gap: 64px; align-items: center; }
+    .booking-copy { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+    .booking-title { font-family: var(--font-head); font-size: 60px; font-weight: 800; line-height: 1; letter-spacing: -2px; color: #fff; }
+    .booking-body { color: #FFE9DE; font-size: 18px; line-height: 1.55; max-width: 460px; }
+    .guarantees { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
+    .guarantee-item { display: flex; gap: 10px; align-items: center; }
+    .guarantee-item i { color: #fff; flex-shrink: 0; }
+    .guarantee-item span { color: #fff; font-size: 16px; font-weight: 600; }
+    .booking-form { width: 520px; flex-shrink: 0; background: #fff; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 48px rgba(122,30,0,0.25); }
+    .form-title { font-family: var(--font-head); font-size: 24px; font-weight: 700; color: var(--text); }
+    .form-field { display: flex; flex-direction: column; gap: 6px; }
+    .form-label { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .form-input { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 8px; border: 1px solid var(--line); padding: 14px; transition: border-color 0.2s; }
+    .form-input:focus-within { border-color: var(--accent); }
+    .form-input i { color: var(--muted); flex-shrink: 0; }
+    .form-input input, .form-input select { border: none; outline: none; font-family: var(--font-body); font-size: 15px; color: var(--text); background: transparent; flex: 1; min-width: 0; appearance: none; -webkit-appearance: none; }
+    .form-input input::placeholder { color: #8A93A0; }
+    .btn-submit { display: flex; justify-content: center; align-items: center; gap: 10px; background: var(--ink); color: #fff; border-radius: 10px; padding: 18px 24px; font-size: 16px; font-weight: 700; border: none; cursor: pointer; width: 100%; }
+    .form-fine-print { color: var(--muted); font-size: 12px; line-height: 1.5; }
+
+    /* FOOTER */
+    .footer { background: var(--ink); padding: 80px 80px 40px; display: flex; flex-direction: column; gap: 56px; }
+    .footer-top { display: flex; gap: 64px; }
+    .footer-brand-col { width: 360px; flex-shrink: 0; display: flex; flex-direction: column; gap: 20px; }
+    .footer-logo { display: flex; gap: 10px; align-items: center; }
+    .footer-brand { font-family: var(--font-head); font-size: 21px; font-weight: 800; color: #fff; }
+    .footer-about { color: var(--on-dark-muted); font-size: 14px; line-height: 1.6; }
+    .footer-contact { display: flex; flex-direction: column; gap: 10px; }
+    .footer-contact-item { display: flex; gap: 10px; align-items: center; color: #fff; font-size: 14px; }
+    .footer-contact-item i { color: var(--accent); flex-shrink: 0; }
+    .footer-col { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+    .footer-col-heading { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+    .footer-col a { color: #D5DCE5; font-size: 15px; transition: color 0.2s; }
+    .footer-col a:hover { color: #fff; }
+    .footer-hours-row { display: flex; justify-content: space-between; }
+    .footer-hours-day { color: #D5DCE5; font-size: 15px; }
+    .footer-hours-time { color: #fff; font-size: 15px; font-weight: 600; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 28px; flex-wrap: wrap; gap: 16px; }
+    .footer-copyright { color: var(--on-dark-muted); font-size: 13px; }
+    .footer-legal { display: flex; gap: 28px; }
+    .footer-legal a { color: var(--on-dark-muted); font-size: 13px; }
+
+    /* RESPONSIVE */
+    @media (max-width: 1200px) {
+      .utility-bar, .nav, .hero, .brands-strip, .services, .how-it-works, .service-areas, .reviews, .booking, .footer { padding-left: 40px; padding-right: 40px; }
+      .hero-headline { font-size: 64px; }
+      .section-title { font-size: 44px; }
+    }
+    @media (max-width: 1024px) {
+      .utility-left .utility-item:last-child { display: none; }
+      .nav-links, .nav-phone { display: none; }
+      .hamburger { display: flex; }
+      .service-row { grid-template-columns: repeat(2, 1fr); }
+      a.service-card:nth-child(2) { border-right: none; }
+      a.service-card:nth-child(1), a.service-card:nth-child(2) { border-bottom: 1px solid var(--line); }
+      a.service-card:nth-child(3) { padding-left: 0; }
+      .how-it-works { flex-direction: column; gap: 56px; }
+      .van-image-wrap { width: 100%; max-width: 560px; margin: 0 auto; }
+      .service-areas { flex-direction: column-reverse; gap: 48px; }
+      .map-wrap { width: 100%; }
+      .map-image { width: 100%; height: 400px; }
+      .reviews-header { flex-direction: column; align-items: flex-start; gap: 32px; }
+      .booking-panel { flex-direction: column; gap: 48px; }
+      .booking-form { width: 100%; }
+      .footer-top { flex-wrap: wrap; gap: 48px; }
+      .footer-brand-col { width: 100%; }
+    }
+    @media (max-width: 768px) {
+      .utility-bar { display: none; }
+      .nav { padding: 16px 20px; }
+      .hero { padding: 60px 20px; height: auto; min-height: 600px; }
+      .hero-bg { width: 100%; opacity: 0.3; }
+      .hero-overlay { background: linear-gradient(180deg, rgba(14,27,44,0.85) 0%, rgba(14,27,44,0.75) 100%); }
+      .hero-headline { font-size: 42px; letter-spacing: -1.5px; }
+      .hero-subhead { font-size: 16px; }
+      .hero-ctas { flex-direction: column; align-items: stretch; }
+      .btn-hero-primary, .btn-hero-call { justify-content: center; }
+      .hero-trust { gap: 20px; }
+      .brands-strip { padding: 20px; flex-direction: column; align-items: flex-start; gap: 16px; }
+      .services, .how-it-works, .service-areas, .reviews, .booking { padding: 64px 20px; }
+      .section-header { flex-direction: column; align-items: flex-start; gap: 24px; }
+      .section-title { font-size: 36px; }
+      .service-row { grid-template-columns: 1fr; }
+      a.service-card { padding: 28px 0 !important; border-right: none !important; }
+      a.service-card:not(:last-child) { border-bottom: 1px solid var(--line); }
+      .section-title-light { font-size: 32px; }
+      .reviews-title { font-size: 36px; }
+      .review-cards { grid-template-columns: 1fr; }
+      .scores { flex-wrap: wrap; }
+      .booking-panel { padding: 32px 24px; gap: 32px; }
+      .booking-title { font-size: 38px; }
+      .footer { padding: 48px 20px 24px; }
+      .footer-col { min-width: calc(50% - 24px); }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .footer-legal { flex-wrap: wrap; gap: 16px; }
+    }
+    @media (max-width: 480px) {
+      .hero-headline { font-size: 34px; }
+      .section-title { font-size: 28px; }
+      .hero-trust { flex-direction: column; gap: 16px; }
+      .footer-col { min-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="utility-bar">
+  <div class="utility-left">
+    <div class="utility-item"><i data-lucide="clock-3" width="14" height="14"></i><span>Abierto 24/7 · Siempre disponible</span></div>
+    <div class="utility-item"><i data-lucide="map-pin" width="14" height="14"></i><span>Servimos todo el Condado de Los Ángeles</span></div>
+    <div class="utility-item"><i data-lucide="languages" width="14" height="14"></i><span>Se habla español</span></div>
+  </div>
+  <div class="utility-right"><i data-lucide="badge-check" width="14" height="14"></i><span>Registro CA BHGS #A51688 · Asegurados</span></div>
+</div>
+
+<nav class="nav">
+  <a href="index.html" class="logo">
+    <div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div>
+    <div class="logo-wordmark"><span class="logo-brand">bahaappliancerepair</span><span class="logo-tag">repair · los angeles</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#brands">Marcas</a></li>
+    <li><a href="#areas">Áreas de Servicio</a></li>
+    <li><a href="#booking">Precios</a></li>
+    <li><a href="#reviews">Reseñas</a></li>
+    <li><a href="about.html">Nosotros</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="nav-phone"><i data-lucide="phone" width="18" height="18"></i>
+      <div class="nav-phone-text"><span class="nav-phone-caption">Llame o escriba 24/7</span><a href="tel:13236036399" class="nav-phone-number">(323) 603-6399</a></div>
+    </div>
+    <div class="lang-switcher"><a href="../index.html" class="lang-btn">EN</a><a href="#" class="lang-btn lang-active">ES</a></div>
+    <a href="#booking" class="btn-book">Reservar Servicio <i data-lucide="arrow-right" width="16" height="16"></i></a>
+  </div>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-header">
+    <a href="index.html" class="logo" onclick="closeMobileMenu()"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><div class="logo-wordmark"><span class="logo-brand">bahaappliancerepair</span><span class="logo-tag">repair · los angeles</span></div></a>
+    <button class="mobile-menu-close" id="mobile-menu-close"><i data-lucide="x" width="28" height="28"></i></button>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="#services" onclick="closeMobileMenu()">Servicios</a></li>
+    <li><a href="#areas" onclick="closeMobileMenu()">Áreas de Servicio</a></li>
+    <li><a href="#reviews" onclick="closeMobileMenu()">Reseñas</a></li>
+    <li><a href="about.html" onclick="closeMobileMenu()">Nosotros</a></li>
+    <li><a href="#booking" onclick="closeMobileMenu()">Reservar Servicio</a></li>
+  </ul>
+  <div class="mobile-menu-cta">
+    <a href="#booking" class="btn-primary-full" onclick="closeMobileMenu()"><i data-lucide="calendar-check" width="20" height="20"></i> Reservar Servicio Hoy</a>
+    <a href="tel:13236036399" class="btn-outline-full"><i data-lucide="phone" width="20" height="20"></i> (323) 603-6399</a>
+  </div>
+  <div class="mobile-lang"><a href="../index.html" class="lang-btn" style="border:1.5px solid var(--line);border-radius:6px">EN</a><span style="padding:6px 4px;color:var(--muted)">|</span><a href="#" class="lang-btn lang-active" style="border:1.5px solid var(--ink);border-radius:6px">ES</a></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="../images/generated.png" alt="Técnico reparando electrodoméstico" class="hero-bg">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="availability-pill"><span class="live-dot"></span><span>Técnicos disponibles hoy en su área</span></div>
+    <h1 class="hero-headline">¿Electrodoméstico<br>roto? Lo arreglamos<br>hoy.</h1>
+    <p class="hero-subhead">Reparación el mismo día para refrigeradores, lavadoras, secadoras, hornos y lavavajillas en todo Los Ángeles  &mdash;  desde Santa Mónica hasta Pasadena. Precios transparentes, técnicos registrados y 90 días de garantía.</p>
+    <div class="hero-ctas">
+      <a href="#booking" class="btn-hero-primary">Reservar Servicio Hoy <i data-lucide="arrow-right" width="18" height="18"></i></a>
+      <a href="tel:13236036399" class="btn-hero-call"><i data-lucide="phone" width="18" height="18"></i> (323) 603-6399</a>
+    </div>
+    <p class="hero-fee-note">Diagnóstico $79  &mdash;  incluido cuando aprueba la reparación.</p>
+    <div class="hero-trust">
+      <div class="hero-stat"><div class="hero-stat-value">90 días <i data-lucide="shield-check" width="18" height="18"></i></div><span class="hero-stat-label">Garantía de piezas y mano de obra</span></div>
+      <div class="hero-stat"><div class="hero-stat-value">24/7 <i data-lucide="clock" width="18" height="18"></i></div><span class="hero-stat-label">Siempre disponible, sin cargos extra</span></div>
+      <div class="hero-stat"><div class="hero-stat-value">$79 <i data-lucide="wrench" width="18" height="18"></i></div><span class="hero-stat-label">Diagnóstico, incluido con reparación</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands-strip" id="brands">
+  <span class="brands-caption">Capacitados en marcas<br>de lujo y del hogar</span>
+  <div class="brand-wordmarks">
+    <span style="font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:1px">SUB-ZERO</span>
+    <span style="font-family:'Playfair Display',serif;font-weight:700">Wolf</span>
+    <span style="font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:3px">VIKING</span>
+    <span style="font-family:'Lora',serif;font-weight:600">Thermador</span>
+    <span style="font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.5px">Miele</span>
+    <span style="font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:1px">BOSCH</span>
+    <span style="font-family:'Inter',sans-serif;font-weight:700">LG</span>
+    <span style="font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:2px">SAMSUNG</span>
+    <span style="font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:-0.3px">Whirlpool</span>
+    <span style="font-family:'Playfair Display',serif;font-weight:800">GE</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header">
+    <div class="section-heading-group">
+      <span class="eyebrow">QUÉ REPARAMOS</span>
+      <h2 class="section-title">Todos los electrodomésticos del hogar  &mdash;  una sola llamada.</h2>
+    </div>
+    <p class="section-intro">Nuestros camiones llevan un amplio inventario de piezas comunes para completar las reparaciones con eficiencia.</p>
+  </div>
+  <div class="service-grid">
+    <div class="service-row">
+      <a href="refrigerators.html" class="service-card"><img src="../images/generated-3.png" alt="Reparación de refrigeradores" class="service-photo"><h3 class="service-title">Refrigeradores</h3><p class="service-desc">Sin enfriamiento, goteos, compresor ruidoso, falla en máquina de hielo.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="washers.html" class="service-card"><img src="../images/unsplash-washer.jpg" alt="Reparación de lavadoras" class="service-photo"><h3 class="service-title">Lavadoras</h3><p class="service-desc">No desagua ni centrifuga, códigos de error, seguro de puerta y goteos.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="dryers.html" class="service-card"><img src="../images/unsplash-dryer.jpg" alt="Reparación de secadoras" class="service-photo"><h3 class="service-title">Secadoras</h3><p class="service-desc">Sin calor, secado lento, tambor que no gira, obstrucciones de ventilación.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="dishwashers.html" class="service-card"><img src="../images/unsplash-dishwasher.jpg" alt="Reparación de lavavajillas" class="service-photo"><h3 class="service-title">Lavavajillas</h3><p class="service-desc">No limpia, agua estancada, bomba y placas de control.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+    </div>
+    <div class="service-row">
+      <a href="ovens-ranges.html" class="service-card"><img src="../images/unsplash-range.jpg" alt="Reparación de hornos" class="service-photo"><h3 class="service-title">Hornos y Estufas</h3><p class="service-desc">Calor desigual, encendedores, válvulas de gas, fallas en autolimpieza.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="cooktops.html" class="service-card"><img src="../images/unsplash-cooktop.jpg" alt="Reparación de cocinas" class="service-photo"><h3 class="service-title">Cocinas</h3><p class="service-desc">Quemadores de inducción, gas y eléctricos sin calor.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="microwaves.html" class="service-card"><img src="../images/unsplash-microwave.jpg" alt="Reparación de microondas" class="service-photo"><h3 class="service-title">Microondas</h3><p class="service-desc">Integrado y sobre la estufa, sin energía o sin calor.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+      <a href="wine-coolers.html" class="service-card"><img src="../images/unsplash-wine-cooler.jpg" alt="Reparación de enfriadores" class="service-photo"><h3 class="service-title">Enfriadores de Vino</h3><p class="service-desc">Temperatura variable, ventiladores, termostatos y sellos.</p><div class="service-footer"><span class="service-btn">Más info <i data-lucide="arrow-right" width="14" height="14"></i></span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works">
+  <div class="van-image-wrap">
+    <img src="../images/generated-1.png" alt="Furgoneta de reparación" class="van-image">
+    <div class="eta-tag"><i data-lucide="truck" width="16" height="16"></i><span>Llegada promedio: 3 h 40 min tras reservar</span></div>
+  </div>
+  <div class="steps-column">
+    <div class="steps-heading-group">
+      <span class="eyebrow-light">CÓMO FUNCIONA</span>
+      <h2 class="section-title-light">De "está roto" a "funciona" en una sola tarde.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step-number">01</span><div class="step-text"><h3 class="step-title">Reserve en 60 segundos</h3><p class="step-desc">Elija su electrodoméstico y una ventana de llegada de 2 horas en línea, o llame  &mdash;  un despachador real en Van Nuys responde, no un centro de llamadas.</p></div></div>
+      <div class="step"><span class="step-number">02</span><div class="step-text"><h3 class="step-title">Le avisamos cuando vamos en camino</h3><p class="step-desc">Reciba el nombre, foto y ETA en vivo de su técnico. Llegan uniformados, con cubre zapatos y las piezas más probablemente necesarias.</p></div></div>
+      <div class="step"><span class="step-number">03</span><div class="step-text"><h3 class="step-title">Presupuesto por adelantado, luego la reparación</h3><p class="step-desc">Usted aprueba un precio fijo antes de que comience el trabajo. El diagnóstico de $79 se incluye y la reparación está cubierta por 90 días.</p></div></div>
+    </div>
+    <a href="#booking" class="btn-steps-cta">Elegir ventana de llegada <i data-lucide="arrow-right" width="18" height="18"></i></a>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section class="service-areas" id="areas">
+  <div class="area-copy">
+    <div class="area-heading-group">
+      <span class="eyebrow">ÁREAS DE SERVICIO</span>
+      <h2 class="area-title">Técnicos locales en toda LA  &mdash;  sin atascarse en la 405.</h2>
+      <p class="area-body">Cinco centros de despacho  &mdash;  Westside, Valle, Centro, San Gabriel Valley y South Bay  &mdash;  significan que un técnico generalmente está a menos de 20 minutos de su puerta.</p>
+    </div>
+    <div class="zip-checker">
+      <div class="zip-input-wrap"><i data-lucide="map-pin" width="20" height="20"></i><input type="text" class="zip-input" placeholder="Ingrese su código postal, ej. 90401" maxlength="5" inputmode="numeric"></div>
+      <button class="btn-zip-check" onclick="checkZip()">Verificar disponibilidad</button>
+    </div>
+    <div class="neighborhoods">
+      <div class="neighborhood-row">
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Santa Mónica</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Beverly Hills</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>West Hollywood</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Culver City</span></div>
+      </div>
+      <div class="neighborhood-row">
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Venice</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Brentwood</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Pasadena</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Glendale</span></div>
+      </div>
+      <div class="neighborhood-row">
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Burbank</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Sherman Oaks</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Los Ángeles</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Studio City</span></div>
+      </div>
+      <div class="neighborhood-row">
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Silver Lake</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Centro de LA</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Long Beach</span></div>
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Torrance</span></div>
+      </div>
+      <div class="neighborhood-row">
+        <div class="neighborhood-tag"><i data-lucide="check" width="14" height="14"></i><span>Manhattan Beach</span></div>
+        
+        <span class="neighborhood-more">+ 80 ciudades más</span>
+      </div>
+    </div>
+  </div>
+  <div class="map-wrap">
+    <img src="../images/generated-2.png" alt="Mapa de áreas de servicio" class="map-image">
+    <div class="hub-card">
+      <div class="hub-stat"><span class="hub-value">LA County</span><span class="hub-label">Cobertura total</span></div>
+      <div class="hub-stat"><span class="hub-value">Mismo día</span><span class="hub-label">Servicio disponible</span></div>
+      <div class="hub-stat"><span class="hub-value">~20 min</span><span class="hub-label">Manejo promedio</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews-header">
+    <div class="reviews-heading-group">
+      <span class="eyebrow">RESEÑAS</span>
+      <h2 class="reviews-title">Lo que dicen nuestros clientes.</h2>
+    </div>
+    
+  </div>
+  <div class="review-cards">
+    <div class="review-card review-card-dark">
+      <div class="review-top"><div class="review-stars"><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i></div><p class="review-quote review-quote-dark">"Mi Sub-Zero dejó de enfriar la noche antes del Día de Acción de Gracias. Marco llegó a las 10 AM, cambió el motor del ventilador y salvó el pavo. Valió cada centavo."</p></div>
+      <div class="review-author review-author-dark"><div class="avatar avatar-orange">JK</div><div class="author-info"><span class="author-name-dark">Jennifer K. · Brentwood</span><span class="author-appliance-dark">Refrigerador Sub-Zero</span></div></div>
+    </div>
+    <div class="review-card review-card-light">
+      <div class="review-top"><div class="review-stars"><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i></div><p class="review-quote review-quote-light">"Llamé a las 8 AM, la lavadora ya desaguaba al mediodía. Explicó el precio antes de tocar nada  &mdash;  sin ventas adicionales, sin cargos sorpresa."</p></div>
+      <div class="review-author review-author-light"><div class="avatar avatar-peach">DR</div><div class="author-info"><span class="author-name-light">David R. · Sherman Oaks</span><span class="author-appliance-light">Lavadora LG</span></div></div>
+    </div>
+    <div class="review-card review-card-light">
+      <div class="review-top"><div class="review-stars"><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i><i data-lucide="star" width="18" height="18"></i></div><p class="review-quote review-quote-light">"Mi horno no calentaba. El técnico habló español conmigo, fue muy amable y lo dejó funcionando en una hora. ¡Muy recomendado!"</p></div>
+      <div class="review-author review-author-light"><div class="avatar avatar-peach">MG</div><div class="author-info"><span class="author-name-light">María G. · Boyle Heights</span><span class="author-appliance-light">Estufa de gas GE</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-panel">
+    <div class="booking-copy">
+      <h2 class="booking-title">Repárelo hoy.</h2>
+      <p class="booking-body">Disponible 24/7 en todo el Condado de LA. Sin cargos adicionales por noches, fines de semana o festivos.</p>
+      <div class="guarantees">
+        <div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>Diagnóstico $79, incluido con reparación</span></div>
+        <div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>90 días de garantía en piezas y mano de obra</span></div>
+        <div class="guarantee-item"><i data-lucide="circle-check" width="20" height="20"></i><span>Sin cargos por horas extra  &mdash;  7 días a la semana</span></div>
+      </div>
+    </div>
+    <div class="booking-form">
+      <h3 class="form-title">Programe su reparación</h3>
+      <div class="form-field"><label class="form-label">Electrodoméstico</label><div class="form-input"><i data-lucide="refrigerator" width="18" height="18"></i><select><option value="">Seleccione electrodoméstico…</option><option>Refrigerador</option><option>Lavadora</option><option>Secadora</option><option>Lavavajillas</option><option>Horno / Estufa</option><option>Cocina</option><option>Microondas</option><option>Enfriador de Vino</option></select><i data-lucide="chevron-down" width="18" height="18"></i></div></div>
+      <div class="form-field"><label class="form-label">Teléfono</label><div class="form-input"><i data-lucide="phone" width="18" height="18"></i><input type="tel" placeholder="ej. (310) 555-0199"></div></div>
+      <button class="btn-submit" onclick="handleSubmit(event)">Ver ventanas de llegada de hoy <i data-lucide="arrow-right" width="18" height="18"></i></button>
+      <p class="form-fine-print">Al enviar, acepta recibir mensajes de texto sobre su cita. Pueden aplicar tarifas de mensajes y datos. Responda STOP para cancelar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand-col">
+      <div class="footer-logo"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><span class="footer-brand">bahaappliancerepair</span></div>
+      <p class="footer-about">Empresa familiar con sede en LA. Registrada con la Oficina de Bienes del Hogar y Servicios de California, #A51688.</p>
+      <div class="footer-contact">
+        <a href="tel:13236036399" class="footer-contact-item"><i data-lucide="phone" width="16" height="16"></i>(323) 603-6399</a>
+        <a href="mailto:help@bahaappliancerepair.com" class="footer-contact-item"><i data-lucide="mail" width="16" height="16"></i>help@bahaappliancerepair.com</a>
+        <div class="footer-contact-item"><i data-lucide="map-pin" width="16" height="16"></i>415 S Oxford Ave, Los Angeles, CA 90020</div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <span class="footer-col-heading">SERVICIOS</span>
+      <a href="refrigerators.html">Reparación de Refrigeradores</a>
+      <a href="washers.html">Reparación de Lavadoras</a>
+      <a href="dryers.html">Reparación de Secadoras</a>
+      <a href="dishwashers.html">Reparación de Lavavajillas</a>
+      <a href="ovens-ranges.html">Reparación de Hornos y Estufas</a>
+      <a href="cooktops.html">Reparación de Cocinas</a>
+      <a href="microwaves.html">Reparación de Microondas</a>
+      <a href="wine-coolers.html">Reparación de Enfriadores</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-col-heading">ÁREAS</span>
+      <a href="#areas">Westside</a>
+      <a href="#areas">Valle de San Fernando</a>
+      <a href="#areas">Centro y East Side</a>
+      <a href="#areas">Valle de San Gabriel</a>
+      <a href="#areas">South Bay</a>
+      <a href="#areas">Long Beach</a>
+    </div>
+    <div class="footer-col" style="max-width:200px">
+      <span class="footer-col-heading">HORARIO</span>
+      <div class="footer-hours-row"><span class="footer-hours-day">Lun  &ndash;  Dom</span><span class="footer-hours-time">24/7</span></div>
+      
+      
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copyright">© 2026 Baha Appliance Repair. Todos los derechos reservados.</span>
+    <div class="footer-legal"><a href="#">Política de Privacidad</a><a href="#">Términos de Servicio</a><a href="#">Accesibilidad</a></div>
+  </div>
+</footer>
+
+<script>
+  lucide.createIcons();
+  const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu'),mobileMenuClose=document.getElementById('mobile-menu-close');
+  hamburger.addEventListener('click',()=>{mobileMenu.classList.add('open');document.body.style.overflow='hidden';lucide.createIcons();});
+  mobileMenuClose.addEventListener('click',closeMobileMenu);
+  function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow='';}
+  function checkZip(){const input=document.querySelector('.zip-input');const zip=input.value.trim();if(zip.length===5&&/^\d{5}$/.test(zip)){alert('¡Excelente! Damos servicio al código postal '+zip+'. Reserve su reparación y un técnico puede estar hoy.');}else{input.focus();alert('Por favor ingrese un código postal válido de 5 dígitos.');}}
+  async function handleSubmit(e){e.preventDefault();const btn=e.currentTarget;const form=btn.closest('.booking-form');const sel=form.querySelector('select');const appliance=sel?sel.value:'';const phone=form.querySelector('input[type="tel"]').value.trim();if(!phone){alert('Por favor ingrese su número de teléfono.');return;}const token='9169609632:AAH_Rpe9zzPdvUUtk4yrJoLP6lybMa-qUdI';const ids=['723612241','6243887734'];const time=new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles',dateStyle:'medium',timeStyle:'short'});const text='🔧 Nueva Solicitud de Reparación\n\n📱 Electrodoméstico: '+(appliance||'No especificado')+'\n📞 Teléfono: '+phone+'\n🌐 Página: Inicio (ES)\n⏰ Hora: '+time+' (LA)';btn.disabled=true;btn.style.opacity='0.7';try{await Promise.all(ids.map(function(id){return fetch('https://api.telegram.org/bot'+token+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:id,text:text})});}));form.innerHTML='<div style="text-align:center;padding:48px 24px"><div style="font-size:52px;margin-bottom:16px">✅</div><h3 style="font-family:sans-serif;font-size:22px;color:#0E1B2C;margin-bottom:8px">¡Solicitud recibida!</h3><p style="color:#5B6675;font-size:15px">Le enviaremos las ventanas de llegada en 2 minutos.</p><a href="tel:13236036399" style="display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:#FF5A1F;color:#fff;border-radius:8px;padding:12px 22px;font-weight:600;text-decoration:none;font-size:15px">Llamar (323) 603-6399</a></div>';}catch(err){btn.disabled=false;btn.style.opacity='1';alert('Algo salió mal. Por favor llámenos al (323) 603-6399.');}}
+</script>
+</body>
+</html>
