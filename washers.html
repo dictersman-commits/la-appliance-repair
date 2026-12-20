@@ -35,6 +35,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="service-styles.css">
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"How much does washer repair cost in Los Angeles?","acceptedAnswer":{"@type":"Answer","text":"Washer repair in Los Angeles typically costs $120–$380. Common repairs: drain pump ($150–$220), door lock ($130–$200), drive motor ($150–$280). Our $50 diagnostic fee is applied to the repair when you approve."}},{"@type":"Question","name":"Do you repair LG and Samsung front-load washers in Los Angeles?","acceptedAnswer":{"@type":"Answer","text":"Yes. We service all brands including LG, Samsung, Whirlpool, Maytag, GE, Bosch, Electrolux and Speed Queen — both top-load and front-load — across all of Los Angeles County."}},{"@type":"Question","name":"My washer will not drain or spin — what could be wrong?","acceptedAnswer":{"@type":"Answer","text":"A washer that will not drain is usually caused by a clogged drain pump filter, failed drain pump, or kinked drain hose. A washer that will not spin may have a worn drive belt, faulty lid switch (top-load), or failed door lock (front-load)."}},{"@type":"Question","name":"Do you offer same-day washer repair in Los Angeles?","acceptedAnswer":{"@type":"Answer","text":"Yes. Same-day washing machine repair across all of Los Angeles County. Call (323) 603-6399 or book online. Our trucks carry common parts for faster first-visit repairs."}},{"@type":"Question","name":"Do you fix both top-load and front-load washing machines?","acceptedAnswer":{"@type":"Answer","text":"Yes. We repair all types including top-load, front-load, high-efficiency (HE), and compact washer units. We also service washer-dryer combo units."}}]
+  }
+  </script>
 </head>
 <body>
 <div class="utility-bar">
@@ -130,6 +138,16 @@
   </div>
 </section>
 
+
+<section class="faq-section">
+  <div class="faq-container">
+    <div class="faq-header">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="faq-title">Washer Repair — Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list"><div class="faq-item"><button class="faq-question">How much does washer repair cost in Los Angeles? <i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-answer"><p>Washer repair typically costs <strong>$120–$380</strong>. Drain pump ($150–$220), door lock ($130–$200), drive motor ($150–$280). Our <strong>$50 diagnostic fee</strong> is applied to the repair when you approve.</p></div></div><div class="faq-item"><button class="faq-question">Do you repair LG and Samsung front-load washers? <i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-answer"><p>Yes. We service <strong>LG, Samsung, Whirlpool, Maytag, GE, Bosch, Electrolux</strong> and all other major brands — top-load and front-load — across Los Angeles County.</p></div></div><div class="faq-item"><button class="faq-question">My washer will not drain or spin — what could be wrong? <i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-answer"><p>Won't drain: clogged filter, failed drain pump, or kinked hose. Won't spin: worn drive belt, faulty lid switch (top-load), or failed door lock (front-load).</p></div></div><div class="faq-item"><button class="faq-question">Do you offer same-day washer repair in Los Angeles? <i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-answer"><p>Yes. Same-day service across all of Los Angeles County. Call <strong>(323) 603-6399</strong> or book online. Common parts stocked on every truck.</p></div></div><div class="faq-item"><button class="faq-question">Do you fix both top-load and front-load machines? <i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-answer"><p>Yes. We repair all types: <strong>top-load, front-load, high-efficiency (HE)</strong>, compact, and washer-dryer combo units.</p></div></div></div>
+  </div>
+</section>
 <footer class="footer">
   <div class="footer-top">
     <div class="footer-brand-col"><div class="footer-logo"><div class="logo-mark"><i data-lucide="wrench" width="22" height="22"></i></div><span class="footer-brand">bahaappliancerepair</span></div><p class="footer-about">Family-owned and LA-based since 2011. Registered with the California Bureau of Household Goods and Services, #A-48213.</p><div class="footer-contact"><a href="tel:13236036399" class="footer-contact-item"><i data-lucide="phone" width="16" height="16"></i>(323) 603-6399</a><a href="mailto:help@sunsetappliance.com" class="footer-contact-item"><i data-lucide="mail" width="16" height="16"></i>help@sunsetappliance.com</a></div></div>
@@ -146,6 +164,21 @@
   mobileMenuClose.addEventListener('click',closeMobileMenu);
   function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow='';}
   async function handleSubmit(e){e.preventDefault();const btn=e.currentTarget;const form=btn.closest('.booking-form');const sel=form.querySelector('select');const appliance=sel?sel.value:'';const phone=form.querySelector('input[type="tel"]').value.trim();if(!phone){alert('Please enter your phone number.');return;}const token='9169609632:AAH_Rpe9zzPdvUUtk4yrJoLP6lybMa-qUdI';const ids=['723612241','6243887734'];const time=new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles',dateStyle:'medium',timeStyle:'short'});const text='🔧 New Repair Request\n\n📱 Appliance: '+(appliance||'Not specified')+'\n📞 Phone: '+phone+'\n🌐 Page: '+document.title.split('·')[0].trim()+'\n⏰ Time: '+time+' (LA)';btn.disabled=true;btn.style.opacity='0.7';try{await Promise.all(ids.map(function(id){return fetch('https://api.telegram.org/bot'+token+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:id,text:text})});}));form.innerHTML='<div style="text-align:center;padding:48px 24px"><div style="font-size:52px;margin-bottom:16px">✅</div><h3 style="font-family:sans-serif;font-size:22px;color:#0E1B2C;margin-bottom:8px">Request received!</h3><p style="color:#5B6675;font-size:15px">We will text you arrival windows within 2 minutes.</p><a href="tel:13236036399" style="display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:#FF5A1F;color:#fff;border-radius:8px;padding:12px 22px;font-weight:600;text-decoration:none;font-size:15px">Call (323) 603-6399</a></div>';}catch(err){btn.disabled=false;btn.style.opacity='1';alert('Something went wrong. Please call us at (323) 603-6399.');}}
+</script>
+
+<script>
+  if (!window._faqInit) {
+    window._faqInit = true;
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+        if (!isOpen) { item.classList.add('open'); }
+        if (window.lucide) lucide.createIcons();
+      });
+    });
+  }
 </script>
 </body>
 </html>
